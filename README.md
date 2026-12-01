@@ -1,2 +1,2 @@
 # autoclicker
-autoclicker
+google.com, pub-4034367778824824, DIRECT, f08c47fec0942fa0
